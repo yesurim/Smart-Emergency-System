@@ -1,0 +1,19 @@
+# Streamlit secret key
+.streamlit/secrets.toml
+
+# Environments
+streamlit_env/
+rt_twilio/
+streamlit/
+.env
+.streamlit/
+.vscode/
+call_logs/
+dd/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS generated files
+.DS_Store
