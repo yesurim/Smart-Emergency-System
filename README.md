@@ -13,7 +13,7 @@
 
 ![SES 데모 화면](docs/main.png)
 
-<h2>프로젝트 소개 <a href="[https://youtu.be/oX3BJtdw-wk](https://youtu.be/ExODNKLkzu4?si=LxBGc5yV9bd9Z8hN)"><img src="https://img.shields.io/badge/발표영상-FF0000?logo=youtube&logoColor=white" align="center" style="vertical-align:middle; margin-bottom:4px;"></a></h2>
+<h2>프로젝트 소개 <a href="https://youtu.be/ExODNKLkzu4?si=LxBGc5yV9bd9Z8hN"><img src="https://img.shields.io/badge/발표영상-FF0000?logo=youtube&logoColor=white" align="center" style="vertical-align:middle; margin-bottom:4px;"></a></h2>
 
 > **핵심 타깃:** 현장에서 반복적인 병원 탐색·확인 과정에 시간을 소모하는 119 구급대원
 
